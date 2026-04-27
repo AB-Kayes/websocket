@@ -1,0 +1,11 @@
+spring:
+    mongodb:
+      host: localhost
+      port: 27017
+      username: chatroom
+      password: password
+      database: chatroom
+      authentication-database: admin
+
+server:
+  port: 8088
